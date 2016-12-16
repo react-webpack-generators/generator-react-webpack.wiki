@@ -28,6 +28,8 @@ Feel free to send us your PRs, contributions to the project are welcome. For big
 
 [TODO]
 
+***
+
 ## Project Structure
 
 [TODO]
